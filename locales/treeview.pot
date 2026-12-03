@@ -8,26 +8,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-28 02:43+0000\n"
+"POT-Creation-Date: 2026-12-03 22:57+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: templates/preference.html.twig templates/profile.html.twig
-#: templates/config.html.twig
-msgid "Treeview - Configuration"
-msgstr ""
-
+#: templates/config.html.twig templates/profile.html.twig
 #: templates/preference.html.twig
-msgid "Launch Treeview at GLPI startup"
-msgstr ""
-
-#: templates/profile.html.twig
-msgid "Can use the treeview"
+msgid "Treeview - Configuration"
 msgstr ""
 
 #: templates/config.html.twig
@@ -91,6 +83,23 @@ msgstr ""
 msgid "Location name"
 msgstr ""
 
+#: templates/profile.html.twig
+msgid "Can use the treeview"
+msgstr ""
+
+#: templates/preference.html.twig
+msgid "Launch Treeview at GLPI startup"
+msgstr ""
+
+#: inc/config.class.php:63 inc/config.class.php:157 inc/preference.class.php:47
+#: setup.php:131 public/left.php:55
+msgid "Tree view"
+msgstr ""
+
+#: inc/config.class.php:268
+msgid "Assets"
+msgstr ""
+
 #: front/config.form.php:37
 #, php-format
 msgid "Invalid target value (%s) ignored"
@@ -98,13 +107,4 @@ msgstr ""
 
 #: front/preference.form.php:40
 msgid "Unable to save preferences"
-msgstr ""
-
-#: inc/preference.class.php:47 inc/config.class.php:61 inc/config.class.php:155
-#: public/left.php:49 setup.php:134
-msgid "Tree view"
-msgstr ""
-
-#: inc/config.class.php:227
-msgid "Assets"
 msgstr ""

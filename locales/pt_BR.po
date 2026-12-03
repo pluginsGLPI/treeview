@@ -1,0 +1,114 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Diego Nobre <diego@koruma.com.br>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 22:57+0000\n"
+"PO-Revision-Date: 2018-08-24 14:49+0000\n"
+"Last-Translator: Diego Nobre <diego@koruma.com.br>, 2026\n"
+"Language-Team: Portuguese (Brazil) (https://app.transifex.com/teclib/teams/28042/pt_BR/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: templates/config.html.twig templates/profile.html.twig
+#: templates/preference.html.twig
+msgid "Treeview - Configuration"
+msgstr "Treeview - Configuração"
+
+#: templates/config.html.twig
+msgid "New window"
+msgstr "Nova janela"
+
+#: templates/config.html.twig
+msgid "The central console"
+msgstr "O console central"
+
+#: templates/config.html.twig
+msgid "Target for all the nodes"
+msgstr "Destino para todos os nós"
+
+#: templates/config.html.twig
+msgid "Should folders be links"
+msgstr "Pastas devem ser links"
+
+#: templates/config.html.twig
+msgid "Nodes can be highlighted"
+msgstr "Os nós podem ser destacados"
+
+#: templates/config.html.twig
+msgid "Tree is drawn with lines"
+msgstr "A árvore é desenhada com linhas"
+
+#: templates/config.html.twig
+msgid "Tree is drawn with icons"
+msgstr "A árvore é desenhada com ícones"
+
+#: templates/config.html.twig
+msgid "Only one node within a parent"
+msgstr "Apenas um nó dentro de um elemento pai"
+
+#: templates/config.html.twig
+msgid "can be expanded at the same time."
+msgstr "pode ser expandido ao mesmo tempo."
+
+#: templates/config.html.twig
+#, php-format
+msgid "%1$s / %2$s"
+msgstr "%1$s / %2$s"
+
+#: templates/config.html.twig
+msgid "Item name"
+msgstr "Nome do item"
+
+#: templates/config.html.twig
+msgid "Short name"
+msgstr "Nome abreviado"
+
+#: templates/config.html.twig
+msgid "Long name"
+msgstr "Nome longo"
+
+#: templates/config.html.twig
+msgid "Comment"
+msgstr "Comentário"
+
+#: templates/config.html.twig
+msgid "Location name"
+msgstr "Nome do local"
+
+#: templates/profile.html.twig
+msgid "Can use the treeview"
+msgstr "É possível usar o treeview"
+
+#: templates/preference.html.twig
+msgid "Launch Treeview at GLPI startup"
+msgstr "Abrir a visualização em árvore ao iniciar o GLPI"
+
+#: inc/config.class.php:63 inc/config.class.php:157
+#: inc/preference.class.php:47 setup.php:131 public/left.php:55
+msgid "Tree view"
+msgstr "Exibição em árvore"
+
+#: inc/config.class.php:268
+msgid "Assets"
+msgstr "Ativos"
+
+#: front/config.form.php:37
+#, php-format
+msgid "Invalid target value (%s) ignored"
+msgstr "Valor de destino inválido (%s) ignorado"
+
+#: front/preference.form.php:40
+msgid "Unable to save preferences"
+msgstr "Não foi possível salvar as preferências"
