@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-25 02:38+0000\n"
+"POT-Creation-Date: 2026-12-02 19:19+0000\n"
 "PO-Revision-Date: 2018-08-24 14:49+0000\n"
 "Last-Translator: EpicIT33, 2026\n"
 "Language-Team: French (France) (https://app.transifex.com/teclib/teams/28042/fr_FR/)\n"
@@ -22,18 +22,10 @@ msgstr ""
 "Language: fr_FR\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: templates/preference.html.twig templates/profile.html.twig
-#: templates/config.html.twig
+#: templates/config.html.twig templates/profile.html.twig
+#: templates/preference.html.twig
 msgid "Treeview - Configuration"
 msgstr "Treeview - Configuration"
-
-#: templates/preference.html.twig
-msgid "Launch Treeview at GLPI startup"
-msgstr "Lancer Treeview au démarrage de GLPI"
-
-#: templates/profile.html.twig
-msgid "Can use the treeview"
-msgstr "Permet d'utiliser l'arborescence"
 
 #: templates/config.html.twig
 msgid "New window"
@@ -96,6 +88,23 @@ msgstr "Commentaire"
 msgid "Location name"
 msgstr "Nom du lieu"
 
+#: templates/profile.html.twig
+msgid "Can use the treeview"
+msgstr "Permet d'utiliser l'arborescence"
+
+#: templates/preference.html.twig
+msgid "Launch Treeview at GLPI startup"
+msgstr "Lancer Treeview au démarrage de GLPI"
+
+#: inc/config.class.php:63 inc/config.class.php:157
+#: inc/preference.class.php:47 setup.php:131 public/left.php:55
+msgid "Tree view"
+msgstr "Arborescence"
+
+#: inc/config.class.php:268
+msgid "Assets"
+msgstr "Matériels"
+
 #: front/config.form.php:37
 #, php-format
 msgid "Invalid target value (%s) ignored"
@@ -104,12 +113,3 @@ msgstr "Valeur cible non valide (%s) ignorée"
 #: front/preference.form.php:40
 msgid "Unable to save preferences"
 msgstr "Impossible d'enregistrer les préférences"
-
-#: inc/preference.class.php:47 inc/config.class.php:61
-#: inc/config.class.php:155 public/left.php:49 setup.php:134
-msgid "Tree view"
-msgstr "Arborescence"
-
-#: inc/config.class.php:227
-msgid "Assets"
-msgstr "Matériels"
