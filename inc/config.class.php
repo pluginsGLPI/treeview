@@ -162,8 +162,8 @@ class PluginTreeviewConfig extends CommonDBTM
         echo "<meta http-equiv='Expires' content='Fri, Jun 12 1981 08:20:00 GMT'>\n";
         echo "<meta http-equiv='Pragma' content='no-cache'>\n";
         echo "<meta http-equiv='Cache-Control' content='no-cache'>\n";
-        echo "<link rel='shortcut icon' type='images/x-icon' href='" .
-             $CFG_GLPI['root_doc'] . "/pics/favicon.ico' >\n";
+        echo "<link rel='shortcut icon' type='image/x-icon' href='" .
+             $CFG_GLPI['root_doc'] . "/favicon.ico' >\n";
 
         // Must be always the top window
         echo Html::scriptBlock('if (top != self) top.location = self.location;');

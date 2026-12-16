@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [UNRELEASED]
+
+### Fixed
+
+- Use the `/favicon.ico` URL, `/pics/favicon.ico` is deprecated since GLPI 11.0.15
+
 ## [1.20.5] - 2026-12-01
 
 ### Changed
